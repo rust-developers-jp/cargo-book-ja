@@ -9,3 +9,4 @@
 ### 変更点
 - `src`ディレクトリ以下のファイルの翻訳
 - `book.toml`の`title`、`git-repository-url`、`edit-url-template`フィールドの変更
+- `README.md`の内容の差し替え
